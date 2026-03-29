@@ -1,0 +1,46 @@
+# Velmora Phase 1 — Python Dependencies
+# =========================================
+# Core
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Data pipeline & HTTP
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Market data
+yfinance>=0.2.30
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=13.0.0          # Parquet support
+
+# ML models
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Statistical
+scipy>=1.11.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+click>=8.1.0
+
+# Database drivers (optional, use SQLite by default)
+psycopg2-binary>=2.9.0   # PostgreSQL (optional)
+
+# Visualization (for reports)
+matplotlib>=3.7.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type checking (dev)
+mypy>=1.5.0
+
+
+

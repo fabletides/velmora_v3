@@ -1,0 +1,108 @@
+{
+  "summary": {
+    "n_lockup_events": 26,
+    "n_pressure_detected": 0,
+    "prevalence": 0.0,
+    "hpi_roc_auc": 0.5,
+    "hpi_accuracy_at_50": 0.6923,
+    "hpi_return_correlation": 0.277,
+    "avg_hpi_when_pressure": 0,
+    "avg_hpi_no_pressure": 18.16,
+    "hpi_discriminative_lift": -18.16
+  },
+  "calibration": [
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 0.0,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 59.01,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 59.01,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 59.01,
+      "pressure_rate": 0.0,
+      "n": 2
+    },
+    {
+      "hpi_mean": 59.01,
+      "pressure_rate": 0.0,
+      "n": 2
+    }
+  ],
+  "stability_by_year": {
+    "2019": {
+      "n": 2,
+      "n_positive": 0,
+      "auc": 0.5
+    },
+    "2020": {
+      "n": 3,
+      "n_positive": 0,
+      "auc": 0.5
+    },
+    "2021": {
+      "n": 14,
+      "n_positive": 0,
+      "auc": 0.5
+    },
+    "2022": {
+      "n": 5,
+      "n_positive": 0,
+      "auc": 0.5
+    },
+    "2024": {
+      "n": 2,
+      "n_positive": 0,
+      "auc": 0.5
+    }
+  },
+  "raw_results_count": 26
+}

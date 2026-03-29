@@ -1,0 +1,1409 @@
+<SEC-DOCUMENT>0001193125-21-279621.txt : 20210923
+<SEC-HEADER>0001193125-21-279621.hdr.sgml : 20210923
+<ACCEPTANCE-DATETIME>20210922182739
+ACCESSION NUMBER:		0001193125-21-279621
+CONFORMED SUBMISSION TYPE:	S-1/A
+PUBLIC DOCUMENT COUNT:		3
+FILED AS OF DATE:		20210923
+DATE AS OF CHANGE:		20210922
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			OppFi Inc.
+		CENTRAL INDEX KEY:			0001818502
+		STANDARD INDUSTRIAL CLASSIFICATION:	FINANCE SERVICES [6199]
+		IRS NUMBER:				851648122
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		S-1/A
+		SEC ACT:		1933 Act
+		SEC FILE NUMBER:	333-258698
+		FILM NUMBER:		211270505
+
+	BUSINESS ADDRESS:	
+		STREET 1:		130 E. RANDOLPH STREET
+		STREET 2:		SUITE 3400
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60601
+		BUSINESS PHONE:		(312) 212-8079
+
+	MAIL ADDRESS:	
+		STREET 1:		130 E. RANDOLPH STREET
+		STREET 2:		SUITE 3400
+		CITY:			CHICAGO
+		STATE:			IL
+		ZIP:			60601
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	FG New America Acquisition Corp.
+		DATE OF NAME CHANGE:	20200717
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>S-1/A
+<SEQUENCE>1
+<FILENAME>d147531ds1a.htm
+<DESCRIPTION>AMENDMENT NO. 1 TO FORM S-1
+<TEXT>
+<HTML><HEAD>
+<TITLE>Amendment No. 1 to Form S-1</TITLE>
+</HEAD>
+ <BODY BGCOLOR="WHITE">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>As filed with the U.S. Securities and Exchange Commission on September&nbsp;22, 2021.
+</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="right"><B>Registration <FONT STYLE="white-space:nowrap">No.&nbsp;333-258698</FONT> </B></P>
+<P STYLE="font-size:4pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P> <P STYLE="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&nbsp;</P>
+<P STYLE="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&nbsp;</P> <P STYLE="margin-top:4pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman" ALIGN="center"><B>UNITED STATES </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman" ALIGN="center"><B>SECURITIES AND EXCHANGE COMMISSION </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman" ALIGN="center"><B>Washington, D.C. 20549 </B></P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center>
+<P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman" ALIGN="center"><B>Amendment
+No.&nbsp;1 to </B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman" ALIGN="center"><B>FORM <FONT STYLE="white-space:nowrap">S-1</FONT> </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman" ALIGN="center"><B>REGISTRATION STATEMENT </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman" ALIGN="center"><B><I>UNDER </I></B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman" ALIGN="center"><B><I>THE
+SECURITIES ACT OF 1933 </I></B></P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:24pt; font-family:Times New Roman" ALIGN="center"><B>OppFi Inc. </B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>(Exact name
+of registrant as specified in its charter) </B></P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center>
+<P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:8pt" ALIGN="center">
+
+
+<TR>
+
+<TD WIDTH="34%"></TD>
+
+<TD VALIGN="bottom"></TD>
+<TD WIDTH="32%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="32%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" ALIGN="center"><B>Delaware</B></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" ALIGN="center"><B>6199</B></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" ALIGN="center"><B><FONT STYLE="white-space:nowrap">85-1648122</FONT></B></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="top" ALIGN="center"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>(State or other jurisdiction of</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>incorporation or organization)</B></P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" ALIGN="center"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>(Primary Standard Industrial</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Classification Code Number)</B></P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" ALIGN="center"><B>(I.R.S. Employer<BR>Identification Number)</B></TD></TR>
+</TABLE> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>130 E. Randolph Street,&nbsp;Suite 3400 </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Chicago,&nbsp;Illinois&nbsp;60601 </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B><FONT STYLE="white-space:nowrap">(312)&nbsp;212-8079</FONT> </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>(Address, including zip code, and telephone number, including area code, of registrant&#146;s principal executive offices) </B></P>
+<P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Jared Kaplan </B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Chief
+Executive Officer </B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>OppFi Inc. </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>130 E. Randolph Street,&nbsp;Suite 3400 </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Chicago,&nbsp;Illinois&nbsp;60601 </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B><FONT STYLE="white-space:nowrap">(312)&nbsp;212-8079</FONT> </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>(Name, address, including zip code, and telephone number, including area code, of agent for service) </B></P>
+<P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B></B><I></I><B></B><B><I>Copies to:</I></B><B></B><I></I><B> </B></P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD WIDTH="50%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="48%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" ALIGN="center"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Shiven Shah</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Chief Financial Officer</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>OppFi Inc.</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>130 E.
+Randolph Street,&nbsp;Suite 3400</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Chicago,&nbsp;Illinois&nbsp;60601</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B><FONT STYLE="white-space:nowrap">(312)&nbsp;212-8079</FONT></B></P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" ALIGN="center"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Joshua M. Samek, Esq.</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Penny J. Minna, Esq.</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>DLA
+Piper LLP (US)</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>200 South Biscayne Boulevard, Suite 2500</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Miami, Florida</B></P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>(305) <FONT
+STYLE="white-space:nowrap">423-8500</FONT></B></P></TD></TR>
+</TABLE> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">Approximate date of commencement of proposed sale to the public: From time to time after this Registration Statement becomes effective. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">If any of the securities being registered on this Form are to be offered on a delayed or continuous basis pursuant to Rule&nbsp;415 under the
+Securities Act of 1933 check the following box.&nbsp;&nbsp;&#9746; </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">If this Form is filed to register additional securities for an
+offering pursuant to Rule 462(b) under the Securities Act, please check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering.&nbsp;&nbsp;&#9744; </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">If this Form is a post-effective amendment filed pursuant to Rule 462(c) under the Securities Act, check the following box and list the
+Securities Act registration statement number of the earlier effective registration statement for the same offering.&nbsp;&nbsp;&#9744; </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">If
+this Form is a post-effective amendment filed pursuant to Rule 462(d) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same
+offering.&nbsp;&nbsp;&#9744; </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a <FONT
+STYLE="white-space:nowrap">non-accelerated</FONT> filer, a smaller reporting company or an emerging growth company. See the definitions of &#147;large accelerated filer,&#148; &#147;accelerated filer,&#148; &#147;smaller reporting company&#148; and
+&#147;emerging growth company&#148; in Rule <FONT STYLE="white-space:nowrap">12b-2</FONT> of the Exchange Act. </P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD WIDTH="17%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="58%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="20%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="2%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom">Large&nbsp;accelerated&nbsp;filer</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">&#9744;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom">Accelerated&nbsp;filer</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">&#9744;</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom"><FONT STYLE="white-space:nowrap">Non-accelerated</FONT> filer</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">&#9746;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom">Smaller&nbsp;reporting&nbsp;company</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">&#9746;</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom"></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom"></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom">Emerging&nbsp;growth&nbsp;company</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">&#9746;</TD></TR>
+</TABLE> <P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended
+transition period for complying with any new or revised financial accounting standards provided pursuant to Section&nbsp;7(a)(2)(B) of the Securities Act.&nbsp;&nbsp;&#9744; </P>
+<P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>CALCULATION OF REGISTRATION FEE </B></P> <P STYLE="font-size:4pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD WIDTH="44%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="13%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="13%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="13%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="13%"></TD></TR>
+
+
+<TR STYLE="font-size:1px; ">
+<TD COLSPAN="9" VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; border-top:1.00px solid #000000">&nbsp;</P></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" ALIGN="center" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Title of Each Class&nbsp;of</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Security Being Registered</B></P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Amount<BR>Being</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Registered<SUP STYLE="font-size:85%; vertical-align:top">(1)</SUP></B></P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Proposed</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Maximum</B></P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Offering
+Price</B></P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>per Security</B></P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Proposed</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Maximum<BR>Aggregate</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Offering Price<SUP STYLE="font-size:85%; vertical-align:top">(1)</SUP></B></P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Amount of</B></P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Registration Fee<SUP STYLE="font-size:85%; vertical-align:top">(2)</SUP></B></P></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Class&nbsp;A common stock, par value $0.0001 per
+share</P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">116,304,132<SUP STYLE="font-size:85%; vertical-align:top">(3)</SUP></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">$9.33<SUP STYLE="font-size:85%; vertical-align:top">(4)</SUP></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">$1,085,117,551.56</TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">$118,386.33</TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Warrants, each whole warrant exercisable for one share of
+Class&nbsp;A common stock, each at an exercise price of $11.50 per share</P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">3,451,964<SUP STYLE="font-size:85%; vertical-align:top">(5)</SUP></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">&#151;<SUP STYLE="font-size:85%; vertical-align:top">(6)</SUP></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">&#151;<SUP STYLE="font-size:85%; vertical-align:top">(6)</SUP></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">&#151;<SUP STYLE="font-size:85%; vertical-align:top">(6)</SUP></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" STYLE="BORDER-TOP:1px solid #000000"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Total</P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">119,756,096</TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" STYLE="BORDER-TOP:1px solid #000000"><FONT SIZE="1">&nbsp;</FONT></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">$1,085,117,551.56</TD>
+<TD VALIGN="bottom" STYLE=" BORDER-LEFT:1px solid #000000; BORDER-TOP:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="BORDER-TOP:1px solid #000000">$118,386.33</TD></TR>
+<TR STYLE="font-size:1px; ">
+<TD COLSPAN="9" VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; border-top:1.00px solid #000000">&nbsp;</P></TD></TR>
+<TR STYLE="font-size:1px; ">
+<TD COLSPAN="9" VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; border-top:1.00px solid #000000">&nbsp;</P></TD></TR>
+</TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(1)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Pursuant to Rule 416(a) under the Securities Act of 1933, as amended (the &#147;Securities Act&#148;), this
+Registration Statement shall also cover any additional shares of the Registrant&#146;s Class&nbsp;A common stock, par value $0.0001 per share (the &#147;Class&nbsp;A Common Stock&#148;), that become issuable as a result of any stock dividend, stock
+split, recapitalization or other similar transaction effected without the receipt of consideration that results in an increase to the number of outstanding shares of the Registrant&#146;s Class&nbsp;A Common Stock, as applicable.
+</P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(2)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Previously paid. </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(3)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Consists of (i) 100,964,668 shares of Class&nbsp;A Common Stock registered for sale by the selling
+securityholders named in this registration statement (excluding the shares referred to in the following clauses (ii)-(iv)), (ii) 3,451,964 shares of Class&nbsp;A Common Stock issuable upon exercise of 3,451,964 Private Placement Warrants (as defined
+below) being registered hereunder, (iii) 11,887,500 shares of Class&nbsp;A Common Stock issuable upon the exercise of 11,887,500 Public Warrants (as defined below). </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(4)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Estimated solely for the purpose of calculating the registration fee pursuant to Rule 457(c) under the
+Securities Act, based upon the average of the high and low prices of the Class&nbsp;A Common Stock on August&nbsp;4, 2021, as reported on The New York Stock Exchange. </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(5)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Represents the resale of 3,451,964 Private Placement Warrants being registered hereunder.
+</P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">(6)</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">In accordance with Rule 457(i), the entire registration fee for the Private Placement Warrants is allocated to
+the shares of Class&nbsp;A Common Stock underlying such Private Placement Warrants, and no separate fee is payable for the Private Placement Warrants. </P></TD></TR></TABLE>
+<P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><center> <P STYLE="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%">&nbsp;</P></center>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman"><B>The registrant hereby amends this Registration Statement on such date or dates as may be necessary to delay its effective date until the
+registrant shall file a further amendment which specifically states that this Registration Statement shall thereafter become effective in accordance with Section&nbsp;8(a) of the Securities Act of 1933, as amended, or until the Registration
+Statement shall become effective on such date as the Securities and Exchange Commission, acting pursuant to said Section&nbsp;8(a), may determine</B>. </P> <P STYLE="font-size:10pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<P STYLE="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&nbsp;</P> <P STYLE="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&nbsp;</P>
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>EXPLANATORY NOTE </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">OppFi Inc. is filing this Amendment No.&nbsp;1 (this &#147;Amendment&#148;) to&nbsp;the Registration Statement on Form <FONT
+STYLE="white-space:nowrap">S-1</FONT> (File <FONT STYLE="white-space:nowrap">No.&nbsp;333-25869),</FONT> filed with the Securities and Exchange Commission on August&nbsp;11, 2021 (the &#147;Registration Statement&#148;), solely to update Item
+16&nbsp;to provide updated consents as Exhibits 23.1 and 23.2. Accordingly, this Amendment consists only of the facing page, this explanatory note, Item 16(a) of Part II of the Registration Statement, as revised, the signature page to the
+Registration Statement and the filed exhibits.&nbsp;The remainder of the Registration Statement is unchanged and has therefore been omitted. </P>
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>PART II </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>INFORMATION NOT REQUIRED IN </B></P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>PROSPECTUS </B></P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="10%" VALIGN="top" ALIGN="left"><B>Item&nbsp;16.</B></TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left"><B>Exhibits and Financial Statement Schedules. </B></P></TD></TR></TABLE>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">(a) Exhibits. The following exhibits are being filed herewith: </P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD></TD>
+
+<TD VALIGN="bottom" WIDTH="3%"></TD>
+<TD WIDTH="92%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"><B>Exhibit<BR>Number</B></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom" ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Description</B></P></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;2.1</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465921020074/tm216184d1_ex2-1.htm">Business Combination Agreement, dated as of February<U></U>&nbsp;
+9, 2021, by and among the Company, Opportunity Financial, LLC and Todd Schwartz, in his capacity as the Members&#146; Representative (incorporated by reference to Exhibit 2.1 of FG New America Acquisition Corp.&#146;s Current Report on Form<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;8-K</FONT><U></U>&nbsp;(File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on February<U></U>&nbsp;11, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;3.1</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521220027/d206615dex31.htm">Second Amended and Restated Certificate of Incorporation of OppFi Inc. (Incorporated by reference to Exhibit 3.1 to the Company&#146;s Amendment
+ No.<U></U>&nbsp;1 to the Registration Statement on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-A</FONT><U></U>&nbsp;(File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed by the Company with the SEC on
+July<U></U>&nbsp;21, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;3.2</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521220027/d206615dex32.htm">Amended and Restated Bylaws of OppFi Inc. (Incorporated by reference to Exhibit 3.2 to the Company&#146;s Amendment No.<U></U>&nbsp;
+1 to the Registration Statement on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-A</FONT><U></U>&nbsp;(File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed by the Company with the SEC on July<U></U>&nbsp;21,
+2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;4.1</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521220027/d206615dex41.htm">Form of Warrant Certificate (Incorporated by reference to Exhibit 4.1 to the Company&#146;s Amendment No.<U></U>&nbsp;
+1 to the Registration Statement on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-A</FONT><U></U>&nbsp;(File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed by the Company with the SEC on July<U></U>&nbsp;21,
+2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;4.2</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465920111795/tm2032320d1_ex4-1.htm">Warrant Agreement, dated as of September<U></U>&nbsp;
+29, 2020, by and between FG New America Acquisition Corp. and Continental Stock Transfer<U></U>&nbsp;&amp; Trust Company (Incorporated by reference to Exhibit 4.1 to FG New America Acquisition Corp.&#146;s Current Report on Form<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed by the Company with the SEC on October<U></U>&nbsp;2, 2020). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">&nbsp;&nbsp;5.1*</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521242313/d92438dex51.htm">Opinion of DLA Piper LLP (US). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.1</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex101.htm">Tax Receivable Agreement, dated as of July<U></U>&nbsp;
+20, 2021, by and among the Company, Opportunity Financial, LLC, the Members and the Members&#146; Representative (incorporated by reference to Exhibit 10.1 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.
+<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.2</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521220027/d206615dex101.htm">Investor Rights Agreement, dated as of July<U></U>&nbsp;
+20, 2021, by and among the Company, the Founder Holders, the Members, the Members&#146; Representative and certain other parties thereto (Incorporated by reference to Exhibit 10.1 to the Company&#146;s Amendment No.<U></U>&nbsp;
+1 to the Registration Statement on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-A</FONT><U></U>&nbsp;(File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed by the Company with the SEC on July, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.3+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex103.htm">Third Amended and Restated Limited Liability Company Agreement of Opportunity Financial, LLC (incorporated by reference to Exhibit 10.3 of the
+ Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.4</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex104.htm">Form of Indemnification Agreement (incorporated by reference to Exhibit 10.4 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.5+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex105.htm">Executive Employment Agreement, dated September<U></U>&nbsp;
+16, 2015, by and between Opportunity Financial, LLC and Jared Kaplan (incorporated by reference to Exhibit 10.5 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)
+</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.6+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex106.htm">Executive Employment Agreement, dated July<U></U>&nbsp;
+8, 2021, by and between Opportunity Financial, LLC and Neville Crawley (incorporated by reference to Exhibit 10.6 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)
+</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.7</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex107.htm">Offer Letter from Opportunity Financial, LLC, dba OppLoans, to Shiven Shah, dated December<U></U>&nbsp;
+12, 2016 (incorporated by reference to Exhibit 10.7 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;
+001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.8</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex108.htm">Offer Letter from Opportunity Financial, LLC, dba OppLoans, to Salvador Hazday, dated May<U></U>&nbsp;
+30, 2017 (incorporated by reference to Exhibit 10.8 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;
+001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.9&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex109.htm">Amended and Restated Revolving Credit Agreement, dated January, 31, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE III,
+ LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.9 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.10&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1010.htm">Amendment No.<U></U>&nbsp;1 to Amended and Restated Revolving Credit Agreement, dated June<U></U>&nbsp;
+5, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE III, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.10 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.11&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1011.htm">Amendment No.<U></U>&nbsp;2 to Amended and Restated Revolving Credit Agreement, dated June<U></U>&nbsp;
+26, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE III, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.11 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+</TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-1 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD></TD>
+
+<TD VALIGN="bottom" WIDTH="3%"></TD>
+<TD WIDTH="91%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"><B>Exhibit<BR>Number</B></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom" ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Description</B></P></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.12&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1012.htm">Amendment No.<U></U>&nbsp;3 to Amended and Restated Revolving Credit Agreement, dated November<U></U>&nbsp;
+13, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE III, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.12 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.13&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1013.htm">Amendment No.<U></U>&nbsp;4 to Amended and Restated Revolving Credit Agreement and Amendment No.<U></U>&nbsp;
+2 to Fee Letter, dated December<U></U>&nbsp;
+16, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE III, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.13 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.14&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1014.htm">Revolving Credit Agreement, dated April<U></U>&nbsp;
+15, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.14 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.15&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1015.htm">Amendment No.<U></U>&nbsp;1 to Revolving Credit Agreement, dated July<U></U>&nbsp;
+18, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.15 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021) </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.16&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1016.htm">Amendment No.<U></U>&nbsp;2 to Revolving Credit Agreement, dated December<U></U>&nbsp;
+20, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.16 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.17&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1017.htm">Amendment No.<U></U>&nbsp;3 to Revolving Credit Agreement, dated January<U></U>&nbsp;
+31, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.17 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.18&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1018.htm">Amendment No.<U></U>&nbsp;4 to Revolving Credit Agreement, dated February<U></U>&nbsp;
+14, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.18 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.19&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1019.htm">Amendment No.<U></U>&nbsp;5 to Revolving Credit Agreement, dated June<U></U>&nbsp;
+5, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.19 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.20&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1020.htm">Amendment No.<U></U>&nbsp;6 to Revolving Credit Agreement, dated June<U></U>&nbsp;
+26, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.20 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.21&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1021.htm">Amendment No.<U></U>&nbsp;7 to Revolving Credit Agreement, dated November<U></U>&nbsp;
+13, 2020 by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.21 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.22&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1022.htm">Amendment No.<U></U>&nbsp;8 to Revolving Credit Agreement and Amendment No.<U></U>&nbsp;2 to Fee Letter, dated December<U></U>&nbsp;
+16, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV, LLC, OppWin, LLC, the Lenders party thereto, and Ares Agent Services, L.P. (incorporated by reference to Exhibit 10.22 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.23&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1023.htm">Senior Secured Multi-Draw Term Loan Facility, dated November<U></U>&nbsp;
+9, 2018, as amended, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.23 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+</TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-2 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD></TD>
+
+<TD VALIGN="bottom" WIDTH="3%"></TD>
+<TD WIDTH="91%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; border-bottom:1.00pt solid #000000; display:table-cell; font-size:8pt; font-family:Times New Roman; "><B>Exhibit<BR>Number</B></P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom" ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Description</B></P></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.24</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1024.htm">First Amendment to Senior Secured Multi-Draw Term Loan Facility, dated April<U></U>&nbsp;
+15, 2019, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.24 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.25&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1025.htm">Second Amendment to Senior Secured Multi-Draw Term Loan Facility, dated May<U></U>&nbsp;
+31, 2019, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.25 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.26</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1026.htm">Third Amendment to Senior Secured Multi-Draw Term Loan Facility, dated February<U></U>&nbsp;
+14, 2020, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.26 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.27&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1027.htm">Fourth Amendment to Senior Secured Multi-Draw Term Loan Facility, dated August<U></U>&nbsp;
+13, 2020, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.27 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.28&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1028.htm">Omnibus Amendment to Loan Agreement and Other Basic Documents, dated March<U></U>&nbsp;
+23, 2021, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.28 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.29&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1029.htm">Sixth Amendment to Senior Secured Multi-Draw Term Loan Facility, dated July<U></U>&nbsp;
+19, 2021, by and among Opportunity Financial, LLC, the other Borrowers party thereto, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.29 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.30&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1030.htm">Amended and Restated Program Agreement, dated November<U></U>&nbsp;
+9, 2018, by and among Opportunity Financial, LLC, Opportunity Funding SPE II, LLC and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.30 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File
+ No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.31&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1031.htm">First Amendment to the Program Agreement, dated May<U></U>&nbsp;
+13, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE II, LLC and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.31 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File
+No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.32</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1032.htm">Second Amendment to the Program Agreement, dated July<U></U>&nbsp;
+19, 2021, by and among Opportunity Financial, LLC, Opportunity Funding SPE II, LLC and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.32 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File
+No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.33&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1033.htm">Revolving Credit Agreement, dated April<U></U>&nbsp;
+15, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE V LLC, OppWin, LLC, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.33 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.34&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1034.htm">First Amendment to Revolving Credit Agreement, dated June<U></U>&nbsp;
+20, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE V LLC, OppWin, LLC, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.34 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.35&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1035.htm">Amendment No.<U></U>&nbsp;2 to Revolving Credit Agreement, dated December<U></U>&nbsp;
+26, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE V LLC, OppWin, LLC, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.35 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.36&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1036.htm">Amendment No.<U></U>&nbsp;3 to Revolving Credit Agreement, dated February<U></U>&nbsp;
+14, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE V LLC, OppWin, LLC, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.36 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+</TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-3 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD></TD>
+
+<TD VALIGN="bottom" WIDTH="3%"></TD>
+<TD WIDTH="91%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; border-bottom:1.00pt solid #000000; display:table-cell; font-size:8pt; font-family:Times New Roman; "><B>Exhibit<BR>Number</B></P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom" ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Description</B></P></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.37&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1037.htm">Amendment No.<U></U>&nbsp;4 to Revolving Credit Agreement, dated May<U></U>&nbsp;
+11, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE V LLC, OppWin, LLC, the Lenders party thereto, and Midtown Madison Management LLC (incorporated by reference to Exhibit 10.37 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.38&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1038.htm">Revolving Credit Agreement, dated August<U></U>&nbsp;
+19, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.38 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.39&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1039.htm">Amendment No.<U></U>&nbsp;1 to Revolving Credit Agreement, dated December<U></U>&nbsp;
+20, 2019, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.39 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.40&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1040.htm">Amendment No.<U></U>&nbsp;2 to Revolving Credit Agreement, dated February<U></U>&nbsp;
+13, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.40 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.41&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1041.htm">Amendment No.<U></U>&nbsp;3 to Revolving Credit Agreement, dated May<U></U>&nbsp;
+5, 2020, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.41 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.42&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1042.htm">Amendment No.<U></U>&nbsp;4 to Revolving Credit Agreement, dated March<U></U>&nbsp;
+31, 2021, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.42 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.43&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1043.htm">Note, dated April<U></U>&nbsp;
+13, 2021, made by Opportunity Financial, LLC in favor of BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.43 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.44&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1044.htm">Marketing and Program Management Agreement, dated as of April<U></U>&nbsp;
+17, 2020, by and between Capital Community Bank and Opportunity Financial, LLC (incorporated by reference to Exhibit 10.44 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.45</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1045.htm">First Amendment to Marketing and Program Management Agreement, dated as of August<U></U>&nbsp;
+10, 2020, by and between Capital Community Bank and Opportunity Financial, LLC (incorporated by reference to Exhibit 10.45 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.46&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1046.htm">Loan Program Agreement, dated as of October<U></U>&nbsp;
+31, 2017, by and between FinWise Bank and Opportunity Financial, LLC (incorporated by reference to Exhibit 10.46 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)
+</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.47&#134;</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1047.htm">First Amendment to the Loan Program Agreement, dated as of January<U></U>&nbsp;
+18, 2018, by and between FinWise Bank and Opportunity Financial, LLC (incorporated by reference to Exhibit 10.47 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)
+</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.48</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521195776/d135342ddefm14a.htm#tx135342_41">OppFi Inc. 2021 Equity Incentive Plan (incorporated by reference to Annex E of FG New America Acquisition Corp.&#146;s Definitive
+ Proxy Statement (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on June<U></U>&nbsp;22, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">10.49</TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1049.htm">Form of OppFi Inc. Stock Option Agreement (incorporated by reference to Exhibit 10.49 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+</TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-4 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" ALIGN="center">
+
+
+<TR>
+
+<TD></TD>
+
+<TD VALIGN="bottom" WIDTH="4%"></TD>
+<TD WIDTH="91%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"><B>Exhibit<BR>Number</B></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom" ALIGN="center" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman" ALIGN="center"><B>Description</B></P></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.50</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1050.htm">OppFi Management Holdings, LLC Profits Interest Plan (incorporated by reference to Exhibit 10.50 of the Company&#146;s Current Report on Form
+ <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.51</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1051.htm">Form of OppFi Management Holdings, LLC Profits Interest Plan Management Profits Interest Agreement (incorporated by reference to Exhibit 10.51
+ of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.52+</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex1052.htm">Program Marketing and Servicing Agreement, dated November<U></U>&nbsp;
+1, 2019, by and between First Electronic Bank and Opportunity Financial, LLC (incorporated by reference to Exhibit 10.52 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.53</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521195776/d135342ddefm14a.htm#tx135342_42">OppFi Inc. 2021 Employee Stock Purchase Plan (incorporated by reference to Annex F of FG New America Acquisition Corp.&#146;s Definitive
+ Proxy Statement (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on June<U></U>&nbsp;22, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.54&#134;+</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465921102860/fgna-20210630xex10d3.htm">Amendment No.<U></U>&nbsp;5 to Revolving Credit Agreement, dated August<U></U>&nbsp;
+6, 2021, by and among Opportunity Financial, LLC, Opportunity Funding SPE IV LLC, OppWin, LLC, the Lenders party thereto, and BMO Harris Bank N.A. (incorporated by reference to Exhibit 10.3 of the Company&#146;s Quarterly Report on Form <FONT
+STYLE="white-space:nowrap">10-Q</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on August<U></U>&nbsp;10, 2021). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.55</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465920111795/tm2032320d1_ex1-1.htm">Underwriting Agreement, dated September<U></U>&nbsp;
+29, 2020, by and among the Company and the underwriters named on Schedule A thereto (incorporated by reference to Exhibit<U></U>&nbsp;1.1 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on October<U></U>&nbsp;2, 2020).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.56</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465920111795/tm2032320d1_ex10-4.htm">Founder Warrants Purchase Agreement, dated September<U></U>&nbsp;
+29, 2020, by and among the Company and FG New America Investors LLC (incorporated by reference to Exhibit<U></U>&nbsp;10.4 of the Company&#146;s Current Report on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on October<U></U>&nbsp;2, 2020).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.57</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465920111795/tm2032320d1_ex10-5.htm">$15 Exercise Price Warrants Purchase Agreement, dated September<U></U>&nbsp;
+29, 2020, by and among the Company and FG New America Investors LLC (incorporated by reference to Exhibit<U></U>&nbsp;10.5 of the Company&#146;s Current Report on Form<U></U><FONT STYLE="white-space:nowrap">&nbsp;8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on October<U></U>&nbsp;2, 2020). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;10.58</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000110465920111795/tm2032320d1_ex10-6.htm">Private Placement Units Purchase Agreement, dated September<U></U>&nbsp;
+29, 2020, by and among the Company and FG New America Investors LLC (incorporated by reference to Exhibit<U></U>&nbsp;10.6 of the Company&#146;s Current Report on Form <FONT STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT
+STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on October<U></U>&nbsp;2, 2020). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;21.1</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521224403/d93222dex211.htm">List of Subsidiaries (incorporated by reference to Exhibit<U></U>&nbsp;10.53 of the Company&#146;s Current Report on Form <FONT
+STYLE="white-space:nowrap">8-K</FONT> (File No.<U></U><FONT STYLE="white-space:nowrap">&nbsp;001-39550)</FONT> filed with the SEC on July<U></U>&nbsp;26, 2021).</A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;23.1**</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="d147531dex231.htm">Consent of RSM US LLP. </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;23.2**</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="d147531dex232.htm">Consent of Plante<U></U>&nbsp;&amp; Moran, PLLC. </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;&nbsp;23.3*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521242313/d92438dex51.htm">Consent of DLA Piper LLP (US) (Included on Exhibit 5.1). </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>&nbsp;24***</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top"><A HREF="http://www.sec.gov/Archives/edgar/data/1818502/000119312521242313/d92438ds1.htm">Power of Attorney. </A></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.INS*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Instance Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.SCH*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Taxonomy Extension Schema Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.CAL*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Taxonomy Extension Calculation Linkbase Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.DEF*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Taxonomy Extension Definition Linkbase Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.LAB*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Taxonomy Extension Label Linkbase Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>101.PRE*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">XBRL Taxonomy Extension Presentation Linkbase Document</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="8"></TD>
+<TD HEIGHT="8" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" NOWRAP>104*</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top">Cover Page Interactive Data File (formatted as Inline XBRL)</TD></TR>
+</TABLE> <P STYLE="line-height:8.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000;width:11%">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">&#134;</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Certain portions of this exhibit have been omitted pursuant to Regulation
+<FONT STYLE="white-space:nowrap">S-K</FONT> Item (601)(b)(10). </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">+</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Certain of the exhibits and schedules to this exhibit have been omitted in accordance with Regulation <FONT
+STYLE="white-space:nowrap">S-K</FONT> Item 601(a)(5). The Registrant agrees to furnish a copy of all omitted exhibits and schedules to the SEC upon its request. </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">*</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Filed as an Exhibit to the Company&#146;s Registration Statement on Form
+<FONT STYLE="white-space:nowrap">S-1</FONT> (File <FONT STYLE="white-space:nowrap">No.&nbsp;333-258698)</FONT> filed by the Company with the SEC on August&nbsp;11, 2021. </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">**</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Filed herewith. </P></TD></TR></TABLE>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="4%" VALIGN="top" ALIGN="left">***</TD>
+<TD ALIGN="left" VALIGN="top"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman; " ALIGN="left">Included on the signature page to the Company&#146;s Registration Statement on Form&nbsp;S-1 (File
+No.&nbsp;333-258698) filed by the Company with the SEC on August&nbsp;11, 2021. </P></TD></TR></TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-5 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always">
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>SIGNATURES </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; text-indent:4%; font-size:10pt; font-family:Times New Roman">Pursuant to the requirements of the Securities Act of 1933, as amended, the registrant has duly caused this Registration Statement to be
+signed on its behalf by the undersigned, thereunto duly authorized, in the City of Chicago, Illinois, on the 22nd day of September, 2021. </P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><DIV ALIGN="right">
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="40%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="7%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="92%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top" COLSPAN="3"><B>OppFi Inc.</B></TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">By:</TD>
+<TD VALIGN="bottom" STYLE=" BORDER-BOTTOM:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="top" STYLE="BORDER-BOTTOM:1px solid #000000">/s/ Jared Kaplan</TD></TR></TABLE></DIV> <DIV ALIGN="right">
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="40%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="12%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="87%"></TD></TR>
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom">Name:</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">Jared Kaplan</TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom">Title:</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">Chief Executive Officer</TD></TR>
+</TABLE></DIV> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Pursuant to the requirements of the Securities Act of 1933, as amended, this Registration Statement has been signed
+below by the following persons in the capacities and on the dates indicated. </P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="100%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="38%"></TD>
+
+<TD VALIGN="bottom"></TD>
+<TD WIDTH="44%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="16%"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<TD VALIGN="bottom" NOWRAP STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman"><B>Name</B></P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="bottom" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman"><B>Position</B></P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom" STYLE="border-bottom:1.00pt solid #000000"> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman"><B>Date</B></P></TD></TR>
+
+
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ Jared Kaplan</P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Jared Kaplan</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Chief Executive Officer (Principal Executive Officer) and Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ Pamela Johnson</P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Pamela Johnson</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Chief Accounting Officer (Principal Accounting Officer)</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ Shiven Shah</P>
+<P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Shiven Shah</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Chief Financial Officer (Principal Financial Officer)</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Todd
+Schwartz</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Chairman of the Board of Directors</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Theodore
+Schwartz</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">David
+Vennettilli</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Christina
+Favilla</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Jocelyn
+Moore</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+<TR STYLE="font-size:1pt">
+<TD HEIGHT="16"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD>
+<TD HEIGHT="16" COLSPAN="2"></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top"> <P STYLE="margin-top:0pt; margin-bottom:0pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">*</P> <P STYLE="margin-top:0pt; margin-bottom:1pt; font-size:10pt; font-family:Times New Roman">Greg
+Zeeman</P></TD>
+<TD VALIGN="bottom">&nbsp;&nbsp;</TD>
+<TD VALIGN="top">Director</TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="top" NOWRAP>September&nbsp;22, 2021</TD></TR>
+</TABLE> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="40%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="13%"></TD>
+
+<TD VALIGN="bottom" WIDTH="1%"></TD>
+<TD WIDTH="86%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">*By:</P></TD>
+<TD VALIGN="bottom" STYLE=" BORDER-BOTTOM:1px solid #000000">&nbsp;</TD>
+<TD VALIGN="bottom" STYLE="BORDER-BOTTOM:1px solid #000000"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">/s/ Shiven Shah</P></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Name:</P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Shiven Shah</P></TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom"> <P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman">Title:</P></TD>
+<TD VALIGN="bottom">&nbsp;</TD>
+<TD VALIGN="bottom">
+<P STYLE=" margin-top:0pt ; margin-bottom:0pt; margin-left:1.00em; text-indent:-1.00em; font-size:10pt; font-family:Times New Roman"><FONT STYLE="white-space:nowrap"><FONT STYLE="white-space:nowrap">Attorney-in-Fact</FONT></FONT></P></TD></TR>
+</TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">II-6 </P>
+
+</DIV></Center>
+
+</BODY></HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-23.1
+<SEQUENCE>2
+<FILENAME>d147531dex231.htm
+<DESCRIPTION>EX-23.1
+<TEXT>
+<HTML><HEAD>
+<TITLE>EX-23.1</TITLE>
+</HEAD>
+ <BODY BGCOLOR="WHITE">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="right"><B>Exhibit 23.1 </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Consent of Independent Registered Public Accounting Firm </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">We consent to the use in this Amendment No.&nbsp;1 to the Registration Statement (No. <FONT STYLE="white-space:nowrap">333-258698)</FONT> on Form <FONT
+STYLE="white-space:nowrap">S-1</FONT> of OppFi Inc. of our report dated February&nbsp;27, 2021, except as to segment reporting discussion in Note 1, addition of Note 14 and amendment to Note 15, which are as of July&nbsp;26, 2021 relating to the
+consolidated financial statements of Opportunity Financial, LLC and Subsidiaries, appearing in the Prospectus, which is part of this Registration Statement. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">We also consent to the reference to our firm under the heading &#147;Experts&#148; in such Prospectus. </P>
+<P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="40%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="100%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">/s/ RSM US LLP</TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">Raleigh, North Carolina</TD></TR>
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="top">September&nbsp;22, 2021</TD></TR>
+</TABLE>
+</DIV></Center>
+
+</BODY></HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-23.2
+<SEQUENCE>3
+<FILENAME>d147531dex232.htm
+<DESCRIPTION>EX-23.2
+<TEXT>
+<HTML><HEAD>
+<TITLE>EX-23.2</TITLE>
+</HEAD>
+ <BODY BGCOLOR="WHITE">
+
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="right"><B>Exhibit 23.2 </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>CONSENT OF INDEPENDENT REGISTERED ACCOUNTING FIRM </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">We consent to the incorporation of our report dated April&nbsp;26, 2021 on the financial statements of FG New America Acquisition Corp. (now known as OppFi
+Inc.) for the period from June&nbsp;24, 2020 (inception) to December&nbsp;31, 2020 in this <FONT STYLE="white-space:nowrap">S-1</FONT> Registration Statement. We also consent to the reference to our firm under the heading &#147;Experts&#148; in such
+Prospectus. </P> <P STYLE="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P><DIV ALIGN="right">
+<TABLE CELLSPACING="0" CELLPADDING="0" WIDTH="40%" BORDER="0" STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt">
+
+
+<TR>
+
+<TD WIDTH="100%"></TD></TR>
+
+
+<TR STYLE="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<TD VALIGN="bottom">/s/ P<SMALL>LANTE</SMALL>&nbsp;&amp; M<SMALL>ORAN</SMALL>, PLLC</TD></TR>
+</TABLE></DIV> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Chicago, Illinois </P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">September&nbsp;22, 2021 </P> <P STYLE="font-size:18pt; margin-top:0pt; margin-bottom:0pt">&nbsp;</P>
+</DIV></Center>
+
+</BODY></HTML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,11 @@
+﻿venv/
+.env
+__pycache__/
+*.pyc
+*.db
+*.pkl
+*.parquet
+node_modules/
+.next/
+dist/
+.DS_Store
